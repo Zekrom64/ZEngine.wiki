@@ -4,4 +4,5 @@ The render system uses **render work** as an abstraction of how different render
 * It is possible to support on all current rendering APIs
 * It better matches how instructions are natively sent to GPUs
 * It _should_ give better performance on APIs that are more abstract (OpenGL)
+* It is _required_ for lower-level APIs (Vulkan)
 * It forces the programmer to consider the most efficient series of operations
